@@ -1,0 +1,36 @@
+plugin.tx_soho_fesoho {
+	view {
+		# cat=plugin.tx_soho_fesoho/file/10; type=string; label=Path to template root (FE)
+		templateRootPath = EXT:soho/Resources/Private/Templates/
+		# cat=plugin.tx_soho_fesoho/file/20; type=string; label=Path to template partials (FE)
+		partialRootPath = EXT:soho/Resources/Private/Partials/
+		# cat=plugin.tx_soho_fesoho/file/30; type=string; label=Path to template layouts (FE)
+		layoutRootPath = EXT:soho/Resources/Private/Layouts/
+	}
+	persistence {
+		# cat=plugin.tx_soho_fesoho/links/10; type=string; label=Default storage PID: used when the plugin has no record storage page
+		storagePid =
+	}
+	settings {
+		# cat=plugin.tx_soho_fesoho/file/40; type=string; label=CSS file: loaded only on pages with the plugin (empty = no CSS)
+		cssFile = EXT:soho/Resources/Public/Css/soho.css
+		# cat=plugin.tx_soho_fesoho/links/20; type=int+; label=Page with the full list of opening hours (link of the short view; empty = same page)
+		listPagePid =
+		# cat=plugin.tx_soho_fesoho/links/30; type=string; label=Holiday pages: comma separated pages whose holidays are shown by every plugin (shared holidays)
+		holidayPid =
+		# cat=plugin.tx_soho_fesoho/enable/10; type=string; label=Notification email: address that receives an alert when no normal opening hours are available (can be set per plugin)
+		emailNotification =
+		# cat=plugin.tx_soho_fesoho/options/10; type=string; label=Date format: ICU pattern (e.g. EEEE d MMMM) or strftime format of version 8 (e.g. %A %e %B); names follow the site language
+		dateFormat = EEEE d MMMM
+		# cat=plugin.tx_soho_fesoho/options/20; type=string; label=Time format: PHP date format (e.g. H:i or g:i A)
+		timeFormat = H:i
+		# cat=plugin.tx_soho_fesoho/options/30; type=boolean; label=Short view: show "closed today"
+		displayClosedMessage = 1
+		# cat=plugin.tx_soho_fesoho/options/40; type=boolean; label=Short view: show the reopening date
+		displayReopenDate = 1
+		# cat=plugin.tx_soho_fesoho/options/50; type=options[Europe (Monday first)=1,US (Sunday first)=0]; label=First day of the week in the list view
+		displayMode = 1
+		# cat=plugin.tx_soho_fesoho/options/60; type=int+; label=Days searched for the reopening date
+		reopenLookahead = 92
+	}
+}

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:soho/Resources/Private/Language/locallang_db.xlf" product-name="soho">
+		<header/>
+		<body>
+			<trans-unit id="plugin.title" resname="plugin.title">
+				<source>Opening hours (soho)</source>
+			</trans-unit>
+			<trans-unit id="plugin.description" resname="plugin.description">
+				<source>Today's opening status with reopening date, or the full list of opening hours, special openings, closures and holidays.</source>
+			</trans-unit>
+			<trans-unit id="plugin.pages" resname="plugin.pages">
+				<source>Pages with the opening hours records</source>
+			</trans-unit>
+			<trans-unit id="plugin.pages.description" resname="plugin.pages.description">
+				<source>Folders or pages that contain the opening hours records. Empty: the current page.</source>
+			</trans-unit>
+			<trans-unit id="flexform.sheet" resname="flexform.sheet">
+				<source>Opening hours</source>
+			</trans-unit>
+			<trans-unit id="flexform.mode" resname="flexform.mode">
+				<source>Display mode</source>
+			</trans-unit>
+			<trans-unit id="flexform.mode.list" resname="flexform.mode.list">
+				<source>Full list</source>
+			</trans-unit>
+			<trans-unit id="flexform.mode.short" resname="flexform.mode.short">
+				<source>Today (short)</source>
+			</trans-unit>
+			<trans-unit id="flexform.dateformat" resname="flexform.dateformat">
+				<source>Date format</source>
+			</trans-unit>
+			<trans-unit id="flexform.dateformat.description" resname="flexform.dateformat.description">
+				<source>ICU pattern, e.g. EEEE d MMMM or dd.MM.yyyy (strftime formats such as %A %e %B still work). Empty: TypoScript setting.</source>
+			</trans-unit>
+			<trans-unit id="flexform.timeformat" resname="flexform.timeformat">
+				<source>Time format</source>
+			</trans-unit>
+			<trans-unit id="flexform.timeformat.description" resname="flexform.timeformat.description">
+				<source>PHP date format, e.g. H:i or g:i A. Empty: TypoScript setting.</source>
+			</trans-unit>
+			<trans-unit id="flexform.emailnotification" resname="flexform.emailnotification">
+				<source>Alert email when no normal opening hours are available</source>
+			</trans-unit>
+			<trans-unit id="flexform.simulatedate" resname="flexform.simulatedate">
+				<source>Simulate date</source>
+			</trans-unit>
+			<trans-unit id="flexform.simulatedate.description" resname="flexform.simulatedate.description">
+				<source>Shows the plugin as on this day, for tests. Leave empty in production.</source>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_normal" resname="tx_soho_domain_model_normal">
+				<source>Normal opening hours</source>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_exceptions" resname="tx_soho_domain_model_exceptions">
+				<source>Special opening</source>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_closed" resname="tx_soho_domain_model_closed">
+				<source>Closure</source>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_holiday" resname="tx_soho_domain_model_holiday">
+				<source>Holiday</source>
+			</trans-unit>
+			<trans-unit id="common.name" resname="common.name">
+				<source>Name</source>
+			</trans-unit>
+			<trans-unit id="common.text" resname="common.text">
+				<source>Text</source>
+			</trans-unit>
+			<trans-unit id="common.text.description" resname="common.text.description">
+				<source>Shown on the website; line breaks are kept.</source>
+			</trans-unit>
+			<trans-unit id="common.notes" resname="common.notes">
+				<source>Internal notes</source>
+			</trans-unit>
+			<trans-unit id="common.notes.description" resname="common.notes.description">
+				<source>Not shown on the website.</source>
+			</trans-unit>
+			<trans-unit id="common.period" resname="common.period">
+				<source>Period</source>
+			</trans-unit>
+			<trans-unit id="common.from" resname="common.from">
+				<source>From</source>
+			</trans-unit>
+			<trans-unit id="common.to" resname="common.to">
+				<source>To (included)</source>
+			</trans-unit>
+			<trans-unit id="common.to.description" resname="common.to.description">
+				<source>Same as From for a single day.</source>
+			</trans-unit>
+			<trans-unit id="tabs.hours" resname="tabs.hours">
+				<source>Opening hours</source>
+			</trans-unit>
+			<trans-unit id="hours.amf" resname="hours.amf">
+				<source>Morning from</source>
+			</trans-unit>
+			<trans-unit id="hours.amt" resname="hours.amt">
+				<source>Morning to</source>
+			</trans-unit>
+			<trans-unit id="hours.pmf" resname="hours.pmf">
+				<source>Afternoon from</source>
+			</trans-unit>
+			<trans-unit id="hours.pmt" resname="hours.pmt">
+				<source>Afternoon to</source>
+			</trans-unit>
+			<trans-unit id="exceptions.hours.description" resname="exceptions.hours.description">
+				<source>Without hours the day is shown as closed. For continuous opening fill in only Morning from and Afternoon to.</source>
+			</trans-unit>
+			<trans-unit id="exceptions.pagelink" resname="exceptions.pagelink">
+				<source>Page with details</source>
+			</trans-unit>
+			<trans-unit id="day.mon" resname="day.mon">
+				<source>Monday</source>
+			</trans-unit>
+			<trans-unit id="day.tue" resname="day.tue">
+				<source>Tuesday</source>
+			</trans-unit>
+			<trans-unit id="day.wed" resname="day.wed">
+				<source>Wednesday</source>
+			</trans-unit>
+			<trans-unit id="day.thu" resname="day.thu">
+				<source>Thursday</source>
+			</trans-unit>
+			<trans-unit id="day.fri" resname="day.fri">
+				<source>Friday</source>
+			</trans-unit>
+			<trans-unit id="day.sat" resname="day.sat">
+				<source>Saturday</source>
+			</trans-unit>
+			<trans-unit id="day.sun" resname="day.sun">
+				<source>Sunday</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

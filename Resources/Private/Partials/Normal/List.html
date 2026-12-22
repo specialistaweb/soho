@@ -1,0 +1,88 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:if condition="{simulated}"><f:render partial="Normal/Simulate" arguments="{_all}" /></f:if>
+
+<section class="soho-section soho-section--normal">
+	<h3 class="tx_soho-normal-title soho-title"><f:translate key="title.normal" extensionName="Soho" /></h3>
+	<f:if condition="{normals}">
+		<f:then>
+			<f:for each="{normals}" as="normal">
+				<details class="soho-period{f:if(condition: normal.current, then: ' soho-period--current')}"{f:if(condition: normal.open, then: ' open')}>
+					<summary class="soho-summary">
+						<f:render partial="Normal/Period" arguments="{item: normal}" />
+						<strong class="soho-name">{normal.name}</strong>
+					</summary>
+					<f:if condition="{normal.text}"><p class="soho-text">{normal.text}</p></f:if>
+					<dl class="soho-week">
+						<f:for each="{normal.days}" as="day">
+							<div class="soho-day{f:if(condition: day.today, then: ' soho-day--today')}">
+								<dt><f:translate key="day.{day.key}" extensionName="Soho" /></dt>
+								<dd>
+									<f:if condition="{day.hours}">
+										<f:then><f:for each="{day.ranges}" as="range"><span class="soho-range">{range}</span></f:for></f:then>
+										<f:else><span class="soho-day__closed"><f:translate key="status.closed" extensionName="Soho" /></span></f:else>
+									</f:if>
+								</dd>
+							</div>
+						</f:for>
+					</dl>
+				</details>
+			</f:for>
+		</f:then>
+		<f:else>
+			<p class="soho-empty"><f:translate key="normal.none" extensionName="Soho" /></p>
+		</f:else>
+	</f:if>
+</section>
+
+<f:if condition="{exceptions}">
+	<section class="soho-section soho-section--exceptions">
+		<h3 class="tx_soho-exceptions-title soho-title"><f:translate key="title.exceptions" extensionName="Soho" /></h3>
+		<ul class="soho-list">
+			<f:for each="{exceptions}" as="item">
+				<li class="soho-item">
+					<f:render partial="Normal/Period" arguments="{item: item}" />
+					<strong class="soho-name">{item.name}</strong>
+					<f:if condition="{item.hours}">
+						<f:then><span class="soho-hours"><f:translate key="status.open" extensionName="Soho" /> {item.hours}</span></f:then>
+						<f:else><span class="soho-day__closed"><f:translate key="status.closed" extensionName="Soho" /></span></f:else>
+					</f:if>
+					<f:if condition="{item.text}"><p class="soho-text">{item.text}</p></f:if>
+					<f:if condition="{item.pagelink}">
+						<f:link.page pageUid="{item.pagelink}" class="soho-link"><f:translate key="link.details" extensionName="Soho" /></f:link.page>
+					</f:if>
+				</li>
+			</f:for>
+		</ul>
+	</section>
+</f:if>
+
+<f:if condition="{closed}">
+	<section class="soho-section soho-section--closed">
+		<h3 class="tx_soho-closed-title soho-title"><f:translate key="title.closed" extensionName="Soho" /></h3>
+		<ul class="soho-list">
+			<f:for each="{closed}" as="item">
+				<li class="soho-item">
+					<f:render partial="Normal/Period" arguments="{item: item}" />
+					<strong class="soho-name">{item.name}</strong>
+					<f:if condition="{item.text}"><p class="soho-text">{item.text}</p></f:if>
+				</li>
+			</f:for>
+		</ul>
+	</section>
+</f:if>
+
+<f:if condition="{holidays}">
+	<section class="soho-section soho-section--holiday">
+		<h3 class="tx_soho-holiday-title soho-title"><f:translate key="title.holiday" extensionName="Soho" /></h3>
+		<ul class="soho-list">
+			<f:for each="{holidays}" as="item">
+				<li class="soho-item">
+					<f:render partial="Normal/Period" arguments="{item: item}" />
+					<strong class="soho-name">{item.name}</strong>
+					<f:if condition="{item.text}"><p class="soho-text">{item.text}</p></f:if>
+				</li>
+			</f:for>
+		</ul>
+	</section>
+</f:if>
+</html>

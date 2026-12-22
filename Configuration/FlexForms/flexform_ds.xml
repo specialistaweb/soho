@@ -1,0 +1,68 @@
+<T3DataStructure>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.sheet</sheetTitle>
+                <type>array</type>
+                <el>
+                    <!-- Historical field name kept, so existing plugins keep their mode without migration -->
+                    <switchableControllerActions>
+                        <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.mode</label>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectSingle</renderType>
+                            <items>
+                                <numIndex index="0">
+                                    <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.mode.list</label>
+                                    <value>Normal-&gt;list</value>
+                                </numIndex>
+                                <numIndex index="1">
+                                    <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.mode.short</label>
+                                    <value>Normal-&gt;short</value>
+                                </numIndex>
+                            </items>
+                        </config>
+                    </switchableControllerActions>
+                    <settings.dateformat>
+                        <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.dateformat</label>
+                        <description>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.dateformat.description</description>
+                        <config>
+                            <type>input</type>
+                            <size>20</size>
+                            <max>60</max>
+                            <eval>trim</eval>
+                            <placeholder>EEEE d MMMM</placeholder>
+                        </config>
+                    </settings.dateformat>
+                    <settings.timeformat>
+                        <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.timeformat</label>
+                        <description>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.timeformat.description</description>
+                        <config>
+                            <type>input</type>
+                            <size>10</size>
+                            <max>20</max>
+                            <eval>trim</eval>
+                            <placeholder>H:i</placeholder>
+                        </config>
+                    </settings.timeformat>
+                    <settings.emailnotification>
+                        <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.emailnotification</label>
+                        <config>
+                            <type>email</type>
+                            <size>30</size>
+                        </config>
+                    </settings.emailnotification>
+                    <settings.simulatedate>
+                        <label>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.simulatedate</label>
+                        <description>LLL:EXT:soho/Resources/Private/Language/locallang_db.xlf:flexform.simulatedate.description</description>
+                        <config>
+                            <type>datetime</type>
+                            <format>date</format>
+                            <default>0</default>
+                        </config>
+                    </settings.simulatedate>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>

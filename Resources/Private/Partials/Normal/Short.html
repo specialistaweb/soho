@@ -1,0 +1,36 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:if condition="{simulated}"><f:render partial="Normal/Simulate" arguments="{_all}" /></f:if>
+<div class="tx_soho soho-short{f:if(condition: open, then: ' soho-short--open', else: ' soho-short--closed')}">
+	<p class="tx_soho-today soho-today">{today}</p>
+
+	<f:if condition="{status}">
+		<f:for each="{items}" as="item">
+			<p class="tx_soho-name soho-name">{item.name}</p>
+			<f:if condition="{item.text}"><p class="tx_soho-text soho-text">{item.text}</p></f:if>
+		</f:for>
+
+		<f:if condition="{open}">
+			<f:then>
+				<p class="tx_soho-hours soho-hours"><span class="soho-badge soho-badge--open"><f:translate key="status.open" extensionName="Soho" /></span> {hours}</p>
+			</f:then>
+			<f:else>
+				<f:if condition="{settings.displayClosedMessage}">
+					<p class="tx_soho-hours soho-hours"><span class="soho-badge soho-badge--closed"><f:translate key="status.closedToday" extensionName="Soho" /></span></p>
+				</f:if>
+				<f:if condition="{settings.displayReopenDate}">
+					<f:if condition="{reopen}">
+						<p class="tx_soho-hours soho-reopen"><f:translate key="status.reopen" extensionName="Soho" /> {reopen}</p>
+					</f:if>
+				</f:if>
+			</f:else>
+		</f:if>
+	</f:if>
+
+	<p class="soho-more">
+		<f:if condition="{listPagePid}">
+			<f:then><f:link.page pageUid="{listPagePid}" class="tx_soho-link soho-link"><f:translate key="link.all" extensionName="Soho" /></f:link.page></f:then>
+			<f:else><f:link.action action="list" class="tx_soho-link soho-link"><f:translate key="link.all" extensionName="Soho" /></f:link.action></f:else>
+		</f:if>
+	</p>
+</div>
+</html>

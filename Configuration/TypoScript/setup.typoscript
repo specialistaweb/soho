@@ -1,0 +1,30 @@
+plugin.tx_soho_fesoho {
+	view {
+		templateRootPaths.0 = EXT:soho/Resources/Private/Templates/
+		templateRootPaths.10 = {$plugin.tx_soho_fesoho.view.templateRootPath}
+		partialRootPaths.0 = EXT:soho/Resources/Private/Partials/
+		partialRootPaths.10 = {$plugin.tx_soho_fesoho.view.partialRootPath}
+		layoutRootPaths.0 = EXT:soho/Resources/Private/Layouts/
+		layoutRootPaths.10 = {$plugin.tx_soho_fesoho.view.layoutRootPath}
+	}
+	persistence {
+		storagePid = {$plugin.tx_soho_fesoho.persistence.storagePid}
+	}
+	mvc {
+		callDefaultActionIfActionCantBeResolved = 1
+	}
+	# empty plugin fields do not override these settings
+	ignoreFlexFormSettingsIfEmpty = dateformat,timeformat,emailnotification,simulatedate
+	settings {
+		cssFile = {$plugin.tx_soho_fesoho.settings.cssFile}
+		listPagePid = {$plugin.tx_soho_fesoho.settings.listPagePid}
+		holidayPid = {$plugin.tx_soho_fesoho.settings.holidayPid}
+		emailNotification = {$plugin.tx_soho_fesoho.settings.emailNotification}
+		dateFormat = {$plugin.tx_soho_fesoho.settings.dateFormat}
+		timeFormat = {$plugin.tx_soho_fesoho.settings.timeFormat}
+		displayClosedMessage = {$plugin.tx_soho_fesoho.settings.displayClosedMessage}
+		displayReopenDate = {$plugin.tx_soho_fesoho.settings.displayReopenDate}
+		displayMode = {$plugin.tx_soho_fesoho.settings.displayMode}
+		reopenLookahead = {$plugin.tx_soho_fesoho.settings.reopenLookahead}
+	}
+}

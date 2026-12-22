@@ -1,0 +1,78 @@
+categories:
+  soho:
+    label: 'Soho - opening hours'
+
+settings:
+  plugin.tx_soho_fesoho.view.templateRootPath:
+    label: 'Path to template root (FE)'
+    category: soho
+    type: string
+    default: 'EXT:soho/Resources/Private/Templates/'
+  plugin.tx_soho_fesoho.view.partialRootPath:
+    label: 'Path to template partials (FE)'
+    category: soho
+    type: string
+    default: 'EXT:soho/Resources/Private/Partials/'
+  plugin.tx_soho_fesoho.view.layoutRootPath:
+    label: 'Path to template layouts (FE)'
+    category: soho
+    type: string
+    default: 'EXT:soho/Resources/Private/Layouts/'
+  plugin.tx_soho_fesoho.persistence.storagePid:
+    label: 'Default storage PID (used when the plugin has no record storage page)'
+    category: soho
+    type: string
+    default: ''
+  plugin.tx_soho_fesoho.settings.cssFile:
+    label: 'CSS file, loaded only on pages with the plugin (empty = no CSS)'
+    category: soho
+    type: string
+    default: 'EXT:soho/Resources/Public/Css/soho.css'
+  plugin.tx_soho_fesoho.settings.listPagePid:
+    label: 'Page with the full list of opening hours (empty = same page)'
+    category: soho
+    type: string
+    default: ''
+  plugin.tx_soho_fesoho.settings.holidayPid:
+    label: 'Holiday pages shared by every plugin (comma separated)'
+    category: soho
+    type: string
+    default: ''
+  plugin.tx_soho_fesoho.settings.emailNotification:
+    label: 'Notification email when no normal opening hours are available'
+    category: soho
+    type: string
+    default: ''
+  plugin.tx_soho_fesoho.settings.dateFormat:
+    label: 'Date format: ICU pattern (EEEE d MMMM) or strftime of version 8 (%A %e %B)'
+    category: soho
+    type: string
+    default: 'EEEE d MMMM'
+  plugin.tx_soho_fesoho.settings.timeFormat:
+    label: 'Time format: PHP date format (H:i)'
+    category: soho
+    type: string
+    default: 'H:i'
+  plugin.tx_soho_fesoho.settings.displayClosedMessage:
+    label: 'Short view: show "closed today"'
+    category: soho
+    type: bool
+    default: true
+  plugin.tx_soho_fesoho.settings.displayReopenDate:
+    label: 'Short view: show the reopening date'
+    category: soho
+    type: bool
+    default: true
+  plugin.tx_soho_fesoho.settings.displayMode:
+    label: 'First day of the week in the list view'
+    category: soho
+    type: string
+    default: '1'
+    enum:
+      '1': 'Europe (Monday first)'
+      '0': 'US (Sunday first)'
+  plugin.tx_soho_fesoho.settings.reopenLookahead:
+    label: 'Days searched for the reopening date'
+    category: soho
+    type: int
+    default: 92

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="it" datatype="plaintext" original="EXT:soho/Resources/Private/Language/locallang.xlf" product-name="soho">
+		<header/>
+		<body>
+			<trans-unit id="status.open" resname="status.open">
+				<source>We are open</source>
+				<target state="translated">Siamo aperti</target>
+			</trans-unit>
+			<trans-unit id="status.closedToday" resname="status.closedToday">
+				<source>Closed today</source>
+				<target state="translated">Oggi chiuso</target>
+			</trans-unit>
+			<trans-unit id="status.closed" resname="status.closed">
+				<source>Closed</source>
+				<target state="translated">Chiuso</target>
+			</trans-unit>
+			<trans-unit id="status.reopen" resname="status.reopen">
+				<source>We reopen on</source>
+				<target state="translated">Riapriamo</target>
+			</trans-unit>
+			<trans-unit id="link.all" resname="link.all">
+				<source>All opening hours</source>
+				<target state="translated">Tutti gli orari</target>
+			</trans-unit>
+			<trans-unit id="link.details" resname="link.details">
+				<source>Details</source>
+				<target state="translated">Dettagli</target>
+			</trans-unit>
+			<trans-unit id="title.normal" resname="title.normal">
+				<source>Opening hours</source>
+				<target state="translated">Orari di apertura</target>
+			</trans-unit>
+			<trans-unit id="title.exceptions" resname="title.exceptions">
+				<source>Special opening hours</source>
+				<target state="translated">Aperture straordinarie</target>
+			</trans-unit>
+			<trans-unit id="title.closed" resname="title.closed">
+				<source>Closures</source>
+				<target state="translated">Chiusure</target>
+			</trans-unit>
+			<trans-unit id="title.holiday" resname="title.holiday">
+				<source>Holidays</source>
+				<target state="translated">Festività</target>
+			</trans-unit>
+			<trans-unit id="normal.none" resname="normal.none">
+				<source>Opening hours are not available at the moment.</source>
+				<target state="translated">Gli orari di apertura non sono disponibili al momento.</target>
+			</trans-unit>
+			<trans-unit id="simulate" resname="simulate">
+				<source>Simulation mode, date:</source>
+				<target state="translated">Modalità simulazione, data:</target>
+			</trans-unit>
+			<trans-unit id="day.mon" resname="day.mon">
+				<source>Mon</source>
+				<target state="translated">Lun</target>
+			</trans-unit>
+			<trans-unit id="day.tue" resname="day.tue">
+				<source>Tue</source>
+				<target state="translated">Mar</target>
+			</trans-unit>
+			<trans-unit id="day.wed" resname="day.wed">
+				<source>Wed</source>
+				<target state="translated">Mer</target>
+			</trans-unit>
+			<trans-unit id="day.thu" resname="day.thu">
+				<source>Thu</source>
+				<target state="translated">Gio</target>
+			</trans-unit>
+			<trans-unit id="day.fri" resname="day.fri">
+				<source>Fri</source>
+				<target state="translated">Ven</target>
+			</trans-unit>
+			<trans-unit id="day.sat" resname="day.sat">
+				<source>Sat</source>
+				<target state="translated">Sab</target>
+			</trans-unit>
+			<trans-unit id="day.sun" resname="day.sun">
+				<source>Sun</source>
+				<target state="translated">Dom</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

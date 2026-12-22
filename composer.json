@@ -1,0 +1,35 @@
+{
+    "name": "specialistaweb/soho",
+    "type": "typo3-cms-extension",
+    "description": "Opening hours: normal hours, special openings, closures and holidays, with today's status and reopening date.",
+    "keywords": ["TYPO3", "extension", "opening hours", "business hours"],
+    "homepage": "https://www.specialistaweb.it",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {"name": "Giulia Tuveri", "email": "gt@specialistaweb.it", "role": "Developer"},
+        {"name": "Alessandro Tuveri", "role": "Developer"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-core": "^13.4 || ^14.3",
+        "typo3/cms-extbase": "^13.4 || ^14.3",
+        "typo3/cms-fluid": "^13.4 || ^14.3",
+        "typo3/cms-frontend": "^13.4 || ^14.3"
+    },
+    "suggest": {
+        "typo3/cms-install": "Runs the upgrade wizard that migrates plugins of version 8"
+    },
+    "replace": {
+        "typo3-ter/soho": "self.version"
+    },
+    "autoload": {
+        "psr-4": {
+            "Specialistaweb\\Soho\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "soho"
+        }
+    }
+}

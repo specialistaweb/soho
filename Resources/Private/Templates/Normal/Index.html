@@ -1,0 +1,10 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+
+<f:section name="main">
+	<f:if condition="{mode} == 'list'">
+		<f:then><f:render partial="Normal/List" arguments="{_all}" /></f:then>
+		<f:else><f:render partial="Normal/Short" arguments="{_all}" /></f:else>
+	</f:if>
+</f:section>
+</html>

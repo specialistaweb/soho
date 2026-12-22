@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="it" datatype="plaintext" original="EXT:soho/Resources/Private/Language/locallang_db.xlf" product-name="soho">
+		<header/>
+		<body>
+			<trans-unit id="plugin.title" resname="plugin.title">
+				<source>Opening hours (soho)</source>
+				<target state="translated">Orari di apertura (soho)</target>
+			</trans-unit>
+			<trans-unit id="plugin.description" resname="plugin.description">
+				<source>Today's opening status with reopening date, or the full list of opening hours, special openings, closures and holidays.</source>
+				<target state="translated">Stato di apertura di oggi con data di riapertura, oppure l'elenco completo di orari, aperture straordinarie, chiusure e festività.</target>
+			</trans-unit>
+			<trans-unit id="plugin.pages" resname="plugin.pages">
+				<source>Pages with the opening hours records</source>
+				<target state="translated">Pagine con i record degli orari</target>
+			</trans-unit>
+			<trans-unit id="plugin.pages.description" resname="plugin.pages.description">
+				<source>Folders or pages that contain the opening hours records. Empty: the current page.</source>
+				<target state="translated">Cartelle o pagine che contengono i record degli orari. Vuoto: la pagina corrente.</target>
+			</trans-unit>
+			<trans-unit id="flexform.sheet" resname="flexform.sheet">
+				<source>Opening hours</source>
+				<target state="translated">Orari di apertura</target>
+			</trans-unit>
+			<trans-unit id="flexform.mode" resname="flexform.mode">
+				<source>Display mode</source>
+				<target state="translated">Modalità di visualizzazione</target>
+			</trans-unit>
+			<trans-unit id="flexform.mode.list" resname="flexform.mode.list">
+				<source>Full list</source>
+				<target state="translated">Elenco completo</target>
+			</trans-unit>
+			<trans-unit id="flexform.mode.short" resname="flexform.mode.short">
+				<source>Today (short)</source>
+				<target state="translated">Oggi (breve)</target>
+			</trans-unit>
+			<trans-unit id="flexform.dateformat" resname="flexform.dateformat">
+				<source>Date format</source>
+				<target state="translated">Formato data</target>
+			</trans-unit>
+			<trans-unit id="flexform.dateformat.description" resname="flexform.dateformat.description">
+				<source>ICU pattern, e.g. EEEE d MMMM or dd.MM.yyyy (strftime formats such as %A %e %B still work). Empty: TypoScript setting.</source>
+				<target state="translated">Pattern ICU, ad es. EEEE d MMMM oppure dd.MM.yyyy (funzionano ancora i formati strftime come %A %e %B). Vuoto: impostazione TypoScript.</target>
+			</trans-unit>
+			<trans-unit id="flexform.timeformat" resname="flexform.timeformat">
+				<source>Time format</source>
+				<target state="translated">Formato ora</target>
+			</trans-unit>
+			<trans-unit id="flexform.timeformat.description" resname="flexform.timeformat.description">
+				<source>PHP date format, e.g. H:i or g:i A. Empty: TypoScript setting.</source>
+				<target state="translated">Formato PHP date, ad es. H:i oppure g:i A. Vuoto: impostazione TypoScript.</target>
+			</trans-unit>
+			<trans-unit id="flexform.emailnotification" resname="flexform.emailnotification">
+				<source>Alert email when no normal opening hours are available</source>
+				<target state="translated">Email di avviso quando non ci sono orari normali</target>
+			</trans-unit>
+			<trans-unit id="flexform.simulatedate" resname="flexform.simulatedate">
+				<source>Simulate date</source>
+				<target state="translated">Simula data</target>
+			</trans-unit>
+			<trans-unit id="flexform.simulatedate.description" resname="flexform.simulatedate.description">
+				<source>Shows the plugin as on this day, for tests. Leave empty in production.</source>
+				<target state="translated">Mostra il plugin come in questo giorno, per i test. Lasciare vuoto in produzione.</target>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_normal" resname="tx_soho_domain_model_normal">
+				<source>Normal opening hours</source>
+				<target state="translated">Orari normali</target>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_exceptions" resname="tx_soho_domain_model_exceptions">
+				<source>Special opening</source>
+				<target state="translated">Apertura straordinaria</target>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_closed" resname="tx_soho_domain_model_closed">
+				<source>Closure</source>
+				<target state="translated">Chiusura</target>
+			</trans-unit>
+			<trans-unit id="tx_soho_domain_model_holiday" resname="tx_soho_domain_model_holiday">
+				<source>Holiday</source>
+				<target state="translated">Festività</target>
+			</trans-unit>
+			<trans-unit id="common.name" resname="common.name">
+				<source>Name</source>
+				<target state="translated">Nome</target>
+			</trans-unit>
+			<trans-unit id="common.text" resname="common.text">
+				<source>Text</source>
+				<target state="translated">Testo</target>
+			</trans-unit>
+			<trans-unit id="common.text.description" resname="common.text.description">
+				<source>Shown on the website; line breaks are kept.</source>
+				<target state="translated">Mostrato sul sito; gli a capo vengono mantenuti.</target>
+			</trans-unit>
+			<trans-unit id="common.notes" resname="common.notes">
+				<source>Internal notes</source>
+				<target state="translated">Note interne</target>
+			</trans-unit>
+			<trans-unit id="common.notes.description" resname="common.notes.description">
+				<source>Not shown on the website.</source>
+				<target state="translated">Non mostrate sul sito.</target>
+			</trans-unit>
+			<trans-unit id="common.period" resname="common.period">
+				<source>Period</source>
+				<target state="translated">Periodo</target>
+			</trans-unit>
+			<trans-unit id="common.from" resname="common.from">
+				<source>From</source>
+				<target state="translated">Dal</target>
+			</trans-unit>
+			<trans-unit id="common.to" resname="common.to">
+				<source>To (included)</source>
+				<target state="translated">Al (compreso)</target>
+			</trans-unit>
+			<trans-unit id="common.to.description" resname="common.to.description">
+				<source>Same as From for a single day.</source>
+				<target state="translated">Uguale a Dal per un solo giorno.</target>
+			</trans-unit>
+			<trans-unit id="tabs.hours" resname="tabs.hours">
+				<source>Opening hours</source>
+				<target state="translated">Orari</target>
+			</trans-unit>
+			<trans-unit id="hours.amf" resname="hours.amf">
+				<source>Morning from</source>
+				<target state="translated">Mattina dalle</target>
+			</trans-unit>
+			<trans-unit id="hours.amt" resname="hours.amt">
+				<source>Morning to</source>
+				<target state="translated">Mattina alle</target>
+			</trans-unit>
+			<trans-unit id="hours.pmf" resname="hours.pmf">
+				<source>Afternoon from</source>
+				<target state="translated">Pomeriggio dalle</target>
+			</trans-unit>
+			<trans-unit id="hours.pmt" resname="hours.pmt">
+				<source>Afternoon to</source>
+				<target state="translated">Pomeriggio alle</target>
+			</trans-unit>
+			<trans-unit id="exceptions.hours.description" resname="exceptions.hours.description">
+				<source>Without hours the day is shown as closed. For continuous opening fill in only Morning from and Afternoon to.</source>
+				<target state="translated">Senza orari il giorno è mostrato come chiuso. Per l'orario continuato compilare solo Mattina dalle e Pomeriggio alle.</target>
+			</trans-unit>
+			<trans-unit id="exceptions.pagelink" resname="exceptions.pagelink">
+				<source>Page with details</source>
+				<target state="translated">Pagina con i dettagli</target>
+			</trans-unit>
+			<trans-unit id="day.mon" resname="day.mon">
+				<source>Monday</source>
+				<target state="translated">Lunedì</target>
+			</trans-unit>
+			<trans-unit id="day.tue" resname="day.tue">
+				<source>Tuesday</source>
+				<target state="translated">Martedì</target>
+			</trans-unit>
+			<trans-unit id="day.wed" resname="day.wed">
+				<source>Wednesday</source>
+				<target state="translated">Mercoledì</target>
+			</trans-unit>
+			<trans-unit id="day.thu" resname="day.thu">
+				<source>Thursday</source>
+				<target state="translated">Giovedì</target>
+			</trans-unit>
+			<trans-unit id="day.fri" resname="day.fri">
+				<source>Friday</source>
+				<target state="translated">Venerdì</target>
+			</trans-unit>
+			<trans-unit id="day.sat" resname="day.sat">
+				<source>Saturday</source>
+				<target state="translated">Sabato</target>
+			</trans-unit>
+			<trans-unit id="day.sun" resname="day.sun">
+				<source>Sunday</source>
+				<target state="translated">Domenica</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
